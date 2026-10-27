@@ -4219,11 +4219,9 @@ void DrawTexturedFace(void *v, byte sheetID)
             }
             ushort *fbPtr = &frameBufferPtr[startX];
             frameBufferPtr += GFX_LINESIZE;
-#if RETRO_REV02
-            int counter = posDifference;
-#else
+
             int counter = posDifference + 1;
-#endif
+
             while (counter--) {
                 if (UPos < 0)
                     UPos = 0;
